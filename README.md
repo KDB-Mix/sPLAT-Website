@@ -8,7 +8,7 @@ This is a website for my game sPLAT
 
 - Forked from: https://github.com/khapilesh/sPLAT
 
-- Website: https://www.kmstudios.dev/sPLAT-Website
+- Website: https://www.kareemdb.com/sPLAT-Website
 
 ___
 If you want to run it locally or edit it, you can install it as a zip file, and run `index.html` to see the main page
